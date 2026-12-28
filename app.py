@@ -46,17 +46,24 @@ p, label, .stMarkdown, .stCaption {
 }
 
 /* Button */
-.stButton button {
-    background-color: #3578a8;
+.stButton > button {
+    background-color: #3578a8 !important;
     color: #ffffff !important;
-    border-radius: 8px;
-    border: none;
-    padding: 8px 22px;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    border: none !important;
+    padding: 8px 18px !important;
 }
 
-/* Button hover */
-.stButton button:hover {
-    background-color: #24527a;
+.stButton > button p {
+    color: #ffffff !important;
+    font-size: 16px !important;
+    font-weight: 600 !important;
+}
+
+.stButton > button:hover {
+    background-color: #24527a !important;
     color: #ffffff !important;
 }
 
