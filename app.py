@@ -69,7 +69,27 @@ p, label, .stMarkdown, .stCaption {
 
 /* Footer */
 .stCaption {
-    color: #526579 !important;
+    color: #526579 !important;}
+
+.stAlert {
+    background-color: #512b2b !important;
+    color: #ffffff !important;
+}
+
+.stAlert p,
+.stAlert div,
+.stAlert span {
+    color: #ffffff !important;
+}
+/* Ham (Genuine) Message */
+.stAlert[data-baseweb="notification"] {
+    color: white !important;
+}
+
+.stAlert[data-baseweb="notification"] p,
+.stAlert[data-baseweb="notification"] span,
+.stAlert[data-baseweb="notification"] div {
+    color: white !important;
 }
 </style>
 """, unsafe_allow_html=True)
@@ -100,9 +120,9 @@ if st.button("Check Message"):
         st.subheader("Classification Result")
 
         if result == "spam":
-            st.error("🚨 Spam Message Detected")
+            st.error("This Message is likely a Spam")
         else:
-            st.success("✅ Ham (Genuine) Message")
+            st.success("It is a legitimate Message")
 
 # Footer
 st.divider()
